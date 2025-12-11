@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f7;
+}
+
+/* Contenedor general */
+.container {
+    max-width: 500px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Botones */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #0074ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005ad1;
+}
+
+/* Botón secundario */
+.btn-secondary {
+    background: #6c757d;
+}
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+/* Enlaces */
+a {
+    color: #0074ff;
+    cursor: pointer;
+}
+
+/* Texto pequeño para credenciales de prueba */
+.test-info {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #444;
+    background: #f7f9ff;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #e2e8ff;
+}
+
+/* Lista de estudiantes (para vista profesor) */
+.student-list {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.student-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #fafafa;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #e6e6e6;
+}
+
+.student-info {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Mensaje de éxito */
+.success {
+    color: green;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Horarios grid (estudiantes) */
+.horarios-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.hora-box {
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.hora-box.selected {
+    background: #0074ff;
+    color: white;
+    border-color: #005ad1;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.student-table th {
+  background: #3b82f6;
+  color: white;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.student-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.student-table tr:hover {
+  background: #f1f5f9;
+}
+
+.student-table button {
+  padding: 6px 10px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.student-table button:hover {
+  background: #059669;
+}
